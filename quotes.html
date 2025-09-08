@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Citations - Dieu est une fleur née sur une tombe</title>
+    <!-- SEO metadata for citations page -->
+    <meta name="description" content="Citations tirées du manifeste « Dieu est une fleur née sur une tombe » de Gabin Parrol. Retrouvez et partagez les meilleures citations de l’ouvrage."/>
+    <meta property="og:title" content="Citations - Dieu est une fleur née sur une tombe"/>
+    <meta property="og:description" content="Collection des citations du manifeste philosophique de Gabin Parrol."/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="https://dieuestunefleur.eu/citations.html"/>
+    <meta property="og:site_name" content="Dieu est une fleur née sur une tombe"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Citations - Dieu est une fleur née sur une tombe"/>
+    <meta name="twitter:description" content="Collection des citations du manifeste philosophique de Gabin Parrol."/>
+    <meta name="keywords" content="citations, manifeste philosophique, origine biologique du sacré, Gabin Parrol"/>
+    <link rel="canonical" href="https://dieuestunefleur.eu/citations.html"/>
+    <!-- Favicon -->
+    <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='0.9em' font-size='90'&gt;🌸&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --primary-black: #1a1a1a;
+            --secondary-black: #2d2d2d;
+            --light-gray: #f8f8f8;
+            --medium-gray: #e0e0e0;
+            --dark-gray: #666;
+            --white: #ffffff;
+            --accent: #000;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --font-sans: 'Segoe UI', 'Arial', sans-serif;
+            --border-radius: 8px;
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        body {
+            font-family: var(--font-serif);
+            line-height: 1.7;
+            color: var(--primary-black);
+            background: var(--white);
+        }
+        /* Header */
+        .header {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-decoration: none;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .logo i {
+            font-size: 1.8rem;
+        }
+        /* Navigation */
+        .nav {
+            background: var(--light-gray);
+            padding: 1rem 0;
+            border-bottom: 2px solid var(--medium-gray);
+        }
+        .nav-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            justify-content: center;
+        }
+        .nav-menu li a {
+            text-decoration: none;
+            color: var(--primary-black);
+            font-family: var(--font-sans);
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: var(--border-radius);
+            transition: var(--transition);
+        }
+        .nav-menu li a:hover,
+        .nav-menu li a.active {
+            background: var(--primary-black);
+            color: var(--white);
+        }
+        /* Titles */
+        .title {
+            font-size: 3rem;
+            margin-top: 1rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            color: var(--primary-black);
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            text-align: center;
+            color: var(--dark-gray);
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+        /* Citations Grid */
+        .citations-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: grid;
+            gap: 2rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .citation-card {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--medium-gray);
+            transition: var(--transition);
+        }
+        .citation-card:hover {
+            box-shadow: var(--shadow);
+            transform: translateY(-2px);
+        }
+        .citation-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        .citation-source {
+            text-align: right;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            color: var(--dark-gray);
+            font-weight: bold;
+        }
+        .social-share {
+            display: flex;
+            gap: 0.5rem;
+            justify-content: flex-end;
+        }
+        .social-btn {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 0.5rem;
+            border-radius: 50%;
+            text-decoration: none;
+            transition: var(--transition);
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+        }
+        .social-btn:hover {
+            background: var(--secondary-black);
+            transform: scale(1.1);
+        }
+        /* Footer */
+        .footer {
+            background: var(--primary-black);
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <a class="logo" href="God%20is%20a%20flower4%20%284%29.htm">
+                <i class="fas fa-book-open"></i> Dieu est une fleur née sur une tombe
+            </a>
+            <div class="author-contact" style="text-align: right;">
+                <span style="font-size: 0.9rem; opacity: 0.8;">Par Gabin Parrol</span><br/>
+                <a href="mailto:gabinparrol@gmail.com" style="font-size: 0.85rem; opacity: 0.8; color: var(--white); text-decoration: none;">gabinparrol@gmail.com</a>
+            </div>
+        </div>
+    </header>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-content">
+            <ul class="nav-menu">
+                <li><a href="God%20is%20a%20flower4%20%284%29.htm"><i class="fas fa-home"></i> Lecture</a></li>
+                <li><a class="active" href="#"><i class="fas fa-quote-right"></i> Citations</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <main class="content">
+        <section class="section" id="citations">
+            <div class="title">Citations</div>
+            <div class="subtitle">Les pensées les plus marquantes du manifeste</div>
+            <div class="citations-grid">
+                <!-- The quotes will be injected here by JavaScript -->
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 - Dieu est une fleur née sur une tombe - Gabin Parrol</p>
+            <p>Manifeste philosophique sur l'origine biologique du sacré</p>
+            <div style="margin-top: 1rem;">
+                <a href="mailto:gabinparrol@gmail.com" style="color: #fff; text-decoration: none;">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+        </div>
+    </footer>
+    <!-- Script -->
+    <script>
+        // Quotes data
+        const quotes = [
+            { text: "Pour qui cherche la lumière ou attend une révélation du ciel, cet essai propose un autre chemin : retournez dans la caverne.", source: "Avant-propos", anchor: "avant-propos" },
+            { text: "Oubliez vos souvenirs et souvenez-vous de l'oubli : cette brume primitive où le sacré respire.", source: "Prologue", anchor: "prologue" },
+            { text: "Dieu est l’inconscient de la vie, et nous en sommes les symptômes fiévreux, les sueurs froides d’une grossesse cosmique qui n’en finit plus d’arriver à son terme.", source: "Introduction", anchor: "introduction" },
+            { text: "Dieu n'est pas une présence, mais une promesse.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "L’oubli n’est pas l’ennemi de la mémoire ; il en est un ferment.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Dieu n’est pas la source de la domestication des plantes, il en est le fruit.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Le sacré ne jaillit pas d’une présence (divine), mais d’une absence (les morts).", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Avant d'être le fruit de la révélation, Dieu est une semence oubliée.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Je n’écris pas pour que l’on se souvienne, mais pour que l’oubli soit suffisamment fertile.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Dieu est une fleur née sur une tombe.", source: "Chapitre 1 : Germination", anchor: "germination" },
+            { text: "Le sacré est une plasticité que l'homme s'acharne à faire dogme.", source: "Chapitre 2 : l'Un", anchor: "chapitre2lun" },
+            { text: "On ne réduit pas les dieux, on les balaie, on les efface, on les tue...", source: "Chapitre 2 : l'Un", anchor: "chapitre2lun" },
+            { text: "Ce qui fut multiple et buissonnant fut jeté au feu, et ce feu devint un buisson ardent : « Écoute, Israël, l’Éternel, notre Dieu, l’Éternel est Un »", source: "Chapitre 2 : L'Un", anchor: "lun" },
+            { text: "Le monothéisme naît du déracinement d’un peuple qui refuse l’effacement.", source: "Chapitre 2 : L'Un", anchor: "lun" },
+            { text: "Yahweh est le comble de l’oubli : celui qui a fait oublier qu'il était lui-même le produit de l’oubli.", source: "Chapitre 2 : L'Un", anchor: "lun" },
+            { text: "Et si le véritable sacré ne résidait pas dans l’unicité, mais dans l’art de laisser les dieux mourir… pour mieux renaître, sous d’autres noms, sous une autre forme, dans un autre berceau ?", source: "Chapitre 2 : L'Un", anchor: "lun" },
+            { text: "L’époque de la sécularisation (les Lumières, la science moderne) n’est pas une rupture abolissant le sacré, mais un prolongement souterrain de la quête de sens. Le sacré ne disparaît jamais, il mute.", source: "Chapitre 3 : La foi", anchor: "foi" },
+            { text: "Je n’écris pas pour ceux qui cherchent Dieu, mais pour ceux en qui Dieu se cherche encore.", source: "Chapitre 3 : La foi", anchor: "foi" },
+            { text: "L'invocation n’est pas une croyance : c’est une technologie de l’esprit, une manière de se repérer dans l’invisible en reliant ce qui échappe à la vie.", source: "Chapitre 4 : Invocation", anchor: "invocation" },
+            { text: "Les grands penseurs sont souvent les sages-femmes ironiques de la divinité qu’ils prétendent enterrer.", source: "Chapitre 4 : Invocation", anchor: "invocation" },
+            { text: "Ce n'est pas l'homme qui invoque Dieu. C'est Dieu qui nous supplie d'exister.", source: "Chapitre 4 : Invocation", anchor: "invocation" },
+            { text: "Invoquer, encore et encore, dans le vacarme ou le silence, une mélodie parfaite que nous ne jouerons jamais, mais dont la poursuite seule nous empêche de tomber dans l’abîme.", source: "Chapitre 4 : Invocation", anchor: "invocation" },
+            { text: "L’inconscient n’est pas un puits personnel. C’est aussi un lit souterrain où coule une rivière vitale qui aspire à rejoindre l’océan.", source: "Chapitre 5 : Rêve", anchor: "reve" },
+            { text: "Freud, en tuant le mythe de Dieu comme Père, a involontairement tué la possibilité du Fils.", source: "Chapitre 5 : Rêve", anchor: "reve" },
+            { text: "La naissance de Dieu ne s’annoncera pas, elle surgira dans la sidération, sans préparation, dans le chaos d’un refoulement arrivé à son terme.", source: "Chapitre 5 : Rêve", anchor: "reve" },
+            { text: "Dieu est l’inconscient de la vie et nous n’en sommes que les symptômes éveillés.", source: "Chapitre 5 : Rêve", anchor: "reve" },
+            { text: "Quand le rêve cesse de nous traverser : ainsi meurent les prophéties.", source: "Chapitre 5 : Rêve", anchor: "reve" },
+            { text: "Le langage parle à travers l'homme bien plus qu'il ne parle à travers le langage.", source: "Chapitre 6 : Génie", anchor: "genie" },
+            { text: "Le langage est le fossile vivant où s’écrit l’histoire du sacré.", source: "Chapitre 6 : Génie", anchor: "genie" },
+            { text: "Il faut imaginer Prométhée non en héros triomphant, mais en titan épuisé, rêvant de mourir en homme et d’être oublié.", source: "Chapitre 6 : Génie", anchor: "genie" },
+            { text: "Les civilisations sont des artères saignant vers les étoiles.", source: "Chapitre 7 : Civilisation", anchor: "civilisation" },
+            { text: "Le glaive sans autel rouille, l'autel sans glaive tombe en poussière.", source: "Chapitre 7 : Civilisation", anchor: "civilisation" },
+            { text: "Rien ne naît du formol des certitudes.", source: "Chapitre 7 : Civilisation", anchor: "civilisation" },
+            { text: "Nous vénérons l’éternité, mais l’histoire est écrite par les champignons qui décomposent autant la végétation, la pierre que les mythes.", source: "Chapitre 7 : Civilisation", anchor: "civilisation" },
+            { text: "L’esprit humain est au cosmos ce que l’aile est au ciel, ce que le pied est à la terre, ce que la nageoire est à l’eau.", source: "Chapitre dernier : Le cycle de La Quête", anchor: "quete" },
+            { text: "La vie impose aux organisations humaines sa phobie de l’inertie, le goût du mouvement perpétuel, qu’il soit rythmé, saccadé ou contraire ; au fond, peu importe où cette danse nous mène. Danser, c’est encore piétiner la terre, sautiller pour défier la gravité avec rythme et beauté.", source: "Chapitre dernier : Le cycle de La Quête", anchor: "quete" },
+            { text: "Dieu est la somme de nos renoncements.", source: "Epilogue : Manifeste de la Résistance contre le Deuxième Homme, 2202, Lagos, Agmaar Shpirtizi", anchor: "quete" }
+        ];
+
+        // Social sharing functions
+        function shareOnTwitter(element) {
+            const text = element.getAttribute('data-text');
+            // Use canonical domain when sharing
+            const url = encodeURIComponent('https://dieuestunefleur.eu');
+            const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text + ' - Dieu est une fleur née sur une tombe')}&url=${url}`;
+            window.open(twitterUrl, '_blank', 'width=600,height=400');
+        }
+        function shareOnFacebook(element) {
+            const text = element.getAttribute('data-text');
+            const url = encodeURIComponent('https://dieuestunefleur.eu');
+            const facebookUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}&quote=${encodeURIComponent(text + ' - Dieu est une fleur née sur une tombe')}`;
+            window.open(facebookUrl, '_blank', 'width=600,height=400');
+        }
+        function shareOnLinkedIn(element) {
+            const text = element.getAttribute('data-text');
+            const url = encodeURIComponent('https://dieuestunefleur.eu');
+            const linkedinUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${url}&summary=${encodeURIComponent(text + ' - Dieu est une fleur née sur une tombe')}`;
+            window.open(linkedinUrl, '_blank', 'width=600,height=400');
+        }
+        function shareOnInstagram(element) {
+            const text = element.getAttribute('data-text');
+            const shareText = text + ' - Dieu est une fleur née sur une tombe';
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareText).then(() => {
+                    alert('Quote copied to clipboard. Open Instagram and paste to share.');
+                    window.open('https://www.instagram.com', '_blank');
+                }).catch(() => {
+                    window.open('https://www.instagram.com', '_blank');
+                });
+            } else {
+                window.open('https://www.instagram.com', '_blank');
+            }
+        }
+        function shareOnReddit(element) {
+            const text = element.getAttribute('data-text');
+            const url = encodeURIComponent('https://dieuestunefleur.eu');
+            const redditUrl = 'https://www.reddit.com/submit?url=' + url + '&title=' + encodeURIComponent(text + ' - Dieu est une fleur née sur une tombe');
+            window.open(redditUrl, '_blank', 'width=600,height=600');
+        }
+        // Build quote cards and append share icons
+        document.addEventListener('DOMContentLoaded', function() {
+            const grid = document.querySelector('.citations-grid');
+            // Path to the main essay page on the production domain
+            const file = 'https://dieuestunefleur.eu/God%20is%20a%20flower4%20%284%29.htm';
+            quotes.forEach(function(q) {
+                const card = document.createElement('div');
+                card.className = 'citation-card';
+                const block = document.createElement('blockquote');
+                block.className = 'citation-text';
+                block.textContent = `"${q.text}"`;
+                card.appendChild(block);
+                const sourceDiv = document.createElement('div');
+                sourceDiv.className = 'citation-source';
+                const prefix = document.createTextNode('- ');
+                sourceDiv.appendChild(prefix);
+                const link = document.createElement('a');
+                link.href = file + '#' + q.anchor;
+                link.textContent = q.source;
+                sourceDiv.appendChild(link);
+                card.appendChild(sourceDiv);
+                const shareDiv = document.createElement('div');
+                shareDiv.className = 'social-share';
+                // Twitter, Facebook, LinkedIn buttons
+                ['Twitter', 'Facebook', 'LinkedIn'].forEach(function(platform) {
+                    const btn = document.createElement('a');
+                    btn.className = 'social-btn';
+                    btn.setAttribute('data-text', q.text);
+                    btn.href = '#';
+                    btn.title = 'Share on ' + platform;
+                    if (platform === 'Twitter') {
+                        btn.setAttribute('onclick', 'shareOnTwitter(this)');
+                    } else if (platform === 'Facebook') {
+                        btn.setAttribute('onclick', 'shareOnFacebook(this)');
+                    } else {
+                        btn.setAttribute('onclick', 'shareOnLinkedIn(this)');
+                    }
+                    const icon = document.createElement('i');
+                    if (platform === 'Twitter') icon.className = 'fab fa-twitter';
+                    if (platform === 'Facebook') icon.className = 'fab fa-facebook-f';
+                    if (platform === 'LinkedIn') icon.className = 'fab fa-linkedin-in';
+                    btn.appendChild(icon);
+                    shareDiv.appendChild(btn);
+                });
+                card.appendChild(shareDiv);
+                grid.appendChild(card);
+            });
+            // After building all share blocks, append Instagram and Reddit icons
+            document.querySelectorAll('.social-share').forEach(function(shareDiv) {
+                const firstBtn = shareDiv.querySelector('.social-btn');
+                if (!firstBtn) return;
+                const text = firstBtn.getAttribute('data-text');
+                // Instagram button
+                const insta = document.createElement('a');
+                insta.className = 'social-btn';
+                insta.setAttribute('data-text', text);
+                insta.href = '#';
+                insta.title = 'Share on Instagram';
+                insta.onclick = function() { shareOnInstagram(insta); };
+                const i1 = document.createElement('i');
+                i1.className = 'fab fa-instagram';
+                insta.appendChild(i1);
+                shareDiv.appendChild(insta);
+                // Reddit button
+                const reddit = document.createElement('a');
+                reddit.className = 'social-btn';
+                reddit.setAttribute('data-text', text);
+                reddit.href = '#';
+                reddit.title = 'Share on Reddit';
+                reddit.onclick = function() { shareOnReddit(reddit); };
+                const i2 = document.createElement('i');
+                i2.className = 'fab fa-reddit-alien';
+                reddit.appendChild(i2);
+                shareDiv.appendChild(reddit);
+            });
+        });
+    </script>
+</body>
+</html>
